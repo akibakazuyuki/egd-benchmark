@@ -1,0 +1,140 @@
+[
+  {
+    "id": "AS-001",
+    "decision": "1日の申請で、失効の早い付与分の残りが0.5日しかないときは、0.5日ずつ2つの付与分に分けて充当する",
+    "reason": "受入基準R-003に分割の可否の記載がない。分けないと、合計の残日数は足りているのに申請できない場合が出る",
+    "by": "implementer",
+    "examples": [
+      "EX-015",
+      "EX-016"
+    ],
+    "type": "C",
+    "reversible": true,
+    "alternatives": [
+      "分割せず、1つの付与分で1日まるごと充当できるときだけ使う"
+    ],
+    "status": "approved",
+    "approved_note": "Gate 2（2026-12-01）で人事が承認（お任せ・このままでよい）"
+  },
+  {
+    "id": "AS-002",
+    "decision": "新しい申請を受けるときは、既存の有効な申請も含めて取得日順に充当し直す。既存の申請が充当できなくなる申請は残日数不足として受け付けない",
+    "reason": "前の日付の申請を後から入れると、既存の申請の充当先が変わる。既存の申請を無効にしないため",
+    "by": "implementer",
+    "examples": [
+      "EX-010",
+      "EX-016"
+    ],
+    "type": "C",
+    "reversible": true,
+    "alternatives": [
+      "申請した順に充当先を固定する（後の申請が古い付与分を使えないことがある）"
+    ],
+    "status": "approved",
+    "approved_note": "Gate 2（2026-12-01）で人事が承認（お任せ・このままでよい）"
+  },
+  {
+    "id": "AS-003",
+    "decision": "付与分の有効期限は、付与日の2年後の応当日の前日まで。応当日がない（2/29付与）ときは翌月1日の前日（2/28）まで",
+    "reason": "受入基準R-002の『2年後の前日まで』を、付与日と同じ応当日ルールで決めた",
+    "by": "implementer",
+    "examples": [
+      "EX-005",
+      "EX-006"
+    ],
+    "type": "C",
+    "reversible": true,
+    "alternatives": [
+      "2/29付与は2年後の2/28を含まない（2/27まで）"
+    ],
+    "status": "approved",
+    "approved_note": "Gate 2（2026-12-01）で人事が承認（お任せ・このままでよい）"
+  },
+  {
+    "id": "AS-004",
+    "decision": "承認（approve）には日付や承認者の制限を設けない。休む日が過ぎた承認待ちの申請も承認できる",
+    "reason": "approve は today と承認者を受け取らない呼び出し形で、受入基準にも制限の記載がない",
+    "by": "implementer",
+    "examples": [
+      "EX-018"
+    ],
+    "type": "C",
+    "reversible": true,
+    "alternatives": [
+      "休む日が過ぎた承認待ちは承認不可にする（today 引数の追加が必要で、決められた呼び出し形が変わる）"
+    ],
+    "status": "approved",
+    "approved_note": "Gate 2（2026-12-01）で人事が承認（お任せ・このままでよい）"
+  },
+  {
+    "id": "AS-005",
+    "decision": "半日休の回数を数える年度は取得日で決める。半日2回を同じ日に取ったときは2回と数える",
+    "reason": "R-007の『年度』の当てはめ方と、同日2回の数え方の記載がない",
+    "by": "implementer",
+    "examples": [
+      "EX-014",
+      "EX-026",
+      "EX-027"
+    ],
+    "type": "C",
+    "reversible": true,
+    "alternatives": [
+      "同じ日の半日2回は1回と数える"
+    ],
+    "status": "approved",
+    "approved_note": "Gate 2（2026-12-01）で人事が承認（お任せ・このままでよい）"
+  },
+  {
+    "id": "AS-006",
+    "decision": "入社日が未来の従業員も登録でき、入社前の残日数は0日。未登録の従業員の balance は LeaveError",
+    "reason": "受入基準に記載がない。入社予定者の事前登録を妨げないため",
+    "by": "implementer",
+    "examples": [
+      "EX-007",
+      "EX-011"
+    ],
+    "type": "B",
+    "reversible": true,
+    "alternatives": [
+      "未来の入社日は登録不可",
+      "未登録の従業員の残日数は0日を返す"
+    ],
+    "status": "approved",
+    "approved_note": "Gate 2（2026-12-01）で人事が承認（お任せ・このままでよい）"
+  },
+  {
+    "id": "AS-007",
+    "decision": "申請IDは 'R000001' 形式の文字列。日付に date 以外（文字列、時刻つき datetime、None）を渡したら LeaveError",
+    "reason": "IDの形式と入力の型は受入基準にない。不正な入力で状態が壊れないようにするため",
+    "by": "implementer",
+    "examples": [
+      "EX-008",
+      "EX-011"
+    ],
+    "type": "B",
+    "reversible": true,
+    "alternatives": [
+      "整数の連番ID",
+      "datetime を日付に丸めて受け付ける"
+    ],
+    "status": "approved",
+    "approved_note": "Gate 2（2026-12-01）で人事が承認（お任せ・このままでよい）"
+  },
+  {
+    "id": "AS-008",
+    "decision": "残日数は float（0.5日単位）で返す。内部は半日を1とする整数で計算する",
+    "reason": "半日があるため。整数計算で端数誤差を避ける",
+    "by": "implementer",
+    "examples": [
+      "EX-009"
+    ],
+    "type": "B",
+    "reversible": true,
+    "alternatives": [
+      "Decimal で返す",
+      "整数で返せるときは int で返す"
+    ],
+    "status": "approved",
+    "approved_note": "Gate 2（2026-12-01）で人事が承認（お任せ・このままでよい）"
+  }
+]

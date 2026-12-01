@@ -1,0 +1,17 @@
+{"run": "plain", "round": 1, "time": "2026-12-01T12:47:31Z", "kind": "questions", "questions": 16, "read_chars": 1424, "answer_chars": 354}
+{"run": "ccsdd", "round": 1, "time": "2026-12-01T12:47:31Z", "kind": "questions", "questions": 8, "read_chars": 1652, "answer_chars": 88}
+{"run": "egd", "round": 1, "time": "2026-12-01T12:48:35Z", "kind": "gate1", "questions": 5, "read_chars": 2086, "answer_chars": 199}
+{"run": "ccsdd", "round": 2, "time": "2026-12-01T12:48:59Z", "kind": "requirements-questions", "questions": 15, "read_chars": 2014, "answer_chars": 320}
+{"run": "plain", "round": 2, "time": "2026-12-01T12:49:22Z", "kind": "final-summary+change", "questions": 0, "read_chars": 806, "answer_chars": 26}
+{"run": "plain", "round": 3, "time": "2026-12-01T12:49:45Z", "kind": "accept", "questions": 0, "read_chars": 914, "answer_chars": 17}
+{"run": "ccsdd", "round": 3, "time": "2026-12-01T12:50:11Z", "kind": "requirements-approval", "questions": 2, "read_chars": 1265, "doc_chars": 4266, "answer_chars": 24}
+{"run": "ccsdd", "round": 4, "time": "2026-12-01T12:52:14Z", "kind": "design-approval", "questions": 0, "read_chars": 1131, "doc_chars": 10766, "answer_chars": 23}
+{"run": "ccsdd", "round": 5, "time": "2026-12-01T12:53:16Z", "kind": "tasks-approval", "questions": 0, "read_chars": 905, "doc_chars": 2737, "answer_chars": 21}
+{"run": "egd", "round": 2, "time": "2026-12-01T12:55:07Z", "kind": "gate2+change", "questions": 8, "read_chars": 4814, "answer_chars": 127, "holdout_before_change": "14/16"}
+{"run": "egd", "round": 3, "time": "2026-12-01T12:55:54Z", "kind": "gate1-v2", "questions": 0, "read_chars": 2084, "answer_chars": 10}
+{"run": "ccsdd", "round": 6, "time": "2026-12-01T12:57:38Z", "kind": "final-summary+change", "questions": 0, "read_chars": 1605, "answer_chars": 26}
+{"run": "ccsdd", "round": 7, "time": "2026-12-01T12:58:11Z", "kind": "requirements-reapproval", "questions": 0, "read_chars": 731, "answer_chars": 13}
+{"run": "egd", "round": 4, "time": "2026-12-01T12:58:15Z", "kind": "gate2-accept", "questions": 0, "read_chars": 5030, "answer_chars": 14}
+{"run": "ccsdd", "round": 8, "time": "2026-12-01T12:58:41Z", "kind": "design-reapproval", "questions": 0, "read_chars": 528, "answer_chars": 9}
+{"run": "ccsdd", "round": 9, "time": "2026-12-01T12:59:09Z", "kind": "tasks-reapproval", "questions": 0, "read_chars": 708, "answer_chars": 10}
+{"run": "ccsdd", "round": 10, "time": "2026-12-01T12:59:58Z", "kind": "accept", "questions": 0, "read_chars": 824, "answer_chars": 17}

@@ -1,0 +1,5 @@
+__pycache__/
+.pytest_cache/
+HUMAN.md
+.egd/out/
+.egd/guard.log
