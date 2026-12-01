@@ -1,0 +1,11 @@
+{"run":"plain","round":1,"at":"2026-12-01T08:23:29Z","kind":"questions","questions":9,"chars":1918}
+{"run":"ccsdd","round":1,"at":"2026-12-01T08:23:55Z","kind":"questions","questions":10,"chars":3808}
+{"run":"egd","round":1,"at":"2026-12-01T08:24:49Z","kind":"gate1","questions":5,"chars":13100,"note":"HUMAN.md 3446 + contract.yaml 9654 (27 examples)"}
+{"run":"ccsdd","round":2,"at":"2026-12-01T08:24:54Z","kind":"approve-requirements","questions":0,"chars":10358}
+{"run":"plain","round":2,"at":"2026-12-01T08:25:33Z","kind":"final-accept","questions":0,"chars":2430}
+{"run":"plain","at":"2026-12-01T08:25:40Z","kind":"done","holdout":"18/18","agent_ms":152936,"tokens":72314}
+{"run":"ccsdd","round":3,"at":"2026-12-01T08:27:16Z","kind":"approve-design","questions":0,"chars":21345}
+{"run":"ccsdd","round":4,"at":"2026-12-01T08:28:08Z","kind":"approve-tasks","questions":0,"chars":8349}
+{"run":"egd","round":2,"at":"2026-12-01T08:28:20Z","kind":"gate2","questions":4,"chars":8075}
+{"run":"egd","at":"2026-12-01T08:28:35Z","kind":"done","holdout":"18/18"}
+{"run":"ccsdd","round":5,"at":"2026-12-01T08:32:52Z","kind":"final-accept","questions":0,"chars":1943}

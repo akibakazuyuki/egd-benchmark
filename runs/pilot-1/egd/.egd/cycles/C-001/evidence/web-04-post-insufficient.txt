@@ -1,0 +1,26 @@
+# 対象コミット: bce5134 / 実行: 2026-12-01 08:27:31 / python3 -m leave.web を起動し curl で取得
+# リクエスト: -X POST -d employee_id=E001&start=2026-12-09&unit=period&end=2026-12-11 http://127.0.0.1:8000/apply
+HTTP/1.0 400 Bad Request
+Date: Tue, 01 Dec 2026 08:27:31 GMT
+Server: WSGIServer/0.2 CPython/3.13.18
+Content-Type: text/html; charset=utf-8
+Content-Length: 1384
+
+<!doctype html>
+<html lang="ja"><head><meta charset="utf-8"><title>有給休暇の申請</title>
+<style>body{font-family:sans-serif;max-width:40em;margin:2em auto}
+.error{color:#b00}.ok{color:#060}td,th{border:1px solid #ccc;padding:.2em .6em}</style>
+</head><body>
+<h1>有給休暇の申請</h1>
+<p class="error">エラー：残日数が足りません（残り1.0日、申請3.0日）</p>
+<form method="post" action="/apply">
+<p>従業員：<select name="employee_id"><option value="E001" selected>E001 佐藤</option><option value="E002">E002 鈴木</option></select></p>
+<p>単位：<label><input type="radio" name="unit" value="day"> 1日</label> <label><input type="radio" name="unit" value="am"> 半日（午前）</label> <label><input type="radio" name="unit" value="pm"> 半日（午後）</label> <label><input type="radio" name="unit" value="period" checked> 期間</label> </p>
+<p>日付（期間は開始日）：<input type="date" name="start" value="2026-12-09" required></p>
+<p>終了日（期間のときだけ）：<input type="date" name="end" value="2026-12-11"></p>
+<p><button type="submit">申請する</button></p>
+</form>
+<h2>残日数</h2>
+<table><tr><th>従業員ID</th><th>氏名</th><th>残日数</th></tr><tr><td>E001</td><td>佐藤</td><td>1.0</td></tr><tr><td>E002</td><td>鈴木</td><td>10.0</td></tr></table>
+<p>今日：2026-12-01</p>
+</body></html>

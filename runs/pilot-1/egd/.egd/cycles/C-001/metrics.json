@@ -1,0 +1,39 @@
+{
+  "cycle": "C-001",
+  "events": [
+    {
+      "event": "cycle_started",
+      "at": "2026-12-01T08:23:10+00:00"
+    },
+    {
+      "event": "gate1_locked",
+      "at": "2026-12-01T08:26:01+00:00",
+      "version": 1
+    },
+    {
+      "event": "verified",
+      "at": "2026-12-01T08:27:34+00:00",
+      "ok": false
+    },
+    {
+      "event": "verified",
+      "at": "2026-12-01T08:27:37+00:00",
+      "ok": false
+    },
+    {
+      "event": "verified",
+      "at": "2026-12-01T08:27:48+00:00",
+      "ok": true
+    },
+    {
+      "event": "report_generated",
+      "at": "2026-12-01T08:27:53+00:00"
+    },
+    {
+      "event": "gate2_accept",
+      "at": "2026-12-01T08:28:28+00:00",
+      "decision": "accept",
+      "note": "Gate 2：AS-001・002・004・006 を承認"
+    }
+  ]
+}

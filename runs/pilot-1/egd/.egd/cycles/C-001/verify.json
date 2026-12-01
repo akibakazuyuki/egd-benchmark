@@ -1,0 +1,78 @@
+{
+  "cycle": "C-001",
+  "at": "2026-12-01T08:27:47+00:00",
+  "ref": null,
+  "lock": {
+    "ok": true,
+    "version": 1,
+    "ref": null,
+    "changed": [],
+    "missing": [],
+    "added": [],
+    "lock_file_changed": false
+  },
+  "boundary": {
+    "ok": true,
+    "changed": [
+      ".egd/cycles/C-001/assumptions.json",
+      ".egd/cycles/C-001/contract.lock",
+      ".egd/cycles/C-001/contract.yaml",
+      ".egd/cycles/C-001/evidence/web-01-get-top.txt",
+      ".egd/cycles/C-001/evidence/web-02-post-day.txt",
+      ".egd/cycles/C-001/evidence/web-03-post-period.txt",
+      ".egd/cycles/C-001/evidence/web-04-post-insufficient.txt",
+      ".egd/cycles/C-001/evidence/web-05-post-overlap.txt",
+      ".egd/cycles/C-001/metrics.json",
+      ".egd/cycles/C-001/verify.json",
+      "src/leave/__init__.py",
+      "src/leave/holidays.py",
+      "src/leave/service.py",
+      "src/leave/store.py",
+      "src/leave/web.py",
+      "tests/acceptance/C-001/test_leave_acceptance.py",
+      "tests/unit/test_leave_unit.py"
+    ],
+    "outside_boundary": [],
+    "protected_touched": []
+  },
+  "acceptance": {
+    "exit_code": 0,
+    "results": {
+      "EX-001": "pass",
+      "EX-002": "pass",
+      "EX-003": "pass",
+      "EX-004": "pass",
+      "EX-005": "pass",
+      "EX-006": "pass",
+      "EX-007": "pass",
+      "EX-008": "pass",
+      "EX-009": "pass",
+      "EX-010": "pass",
+      "EX-011": "pass",
+      "EX-012": "pass",
+      "EX-013": "pass",
+      "EX-014": "pass",
+      "EX-015": "pass",
+      "EX-016": "pass",
+      "EX-017": "pass",
+      "EX-018": "pass",
+      "EX-019": "pass",
+      "EX-020": "pass",
+      "EX-021": "pass",
+      "EX-022": "pass",
+      "EX-023": "pass",
+      "EX-024": "pass",
+      "EX-025": "pass",
+      "EX-026": "pass",
+      "EX-027": "pass"
+    },
+    "ok": true
+  },
+  "regression": {
+    "exit_code": 0,
+    "total": 10,
+    "failed": 0,
+    "ok": true
+  },
+  "ok": true
+}

@@ -1,0 +1,118 @@
+[
+  {
+    "id": "AS-001",
+    "decision": "期間の日数は土日と国民の祝日だけを除き、年末年始（12-29〜01-03の祝日でない平日）は数える",
+    "reason": "Gate 1のQ3が「お任せ」。要求の文言（土日と国民の祝日を除く）どおりにした",
+    "by": "implementer",
+    "examples": [
+      "EX-004",
+      "EX-005"
+    ],
+    "type": "C",
+    "reversible": true,
+    "alternatives": [
+      "年末年始を会社休日として除く"
+    ],
+    "status": "approved"
+  },
+  {
+    "id": "AS-002",
+    "decision": "申請の取消・変更は作らない",
+    "reason": "Gate 1で不足観点が「お任せ」。要求に記載がなく、承認の仕組みも今回は作らないため",
+    "by": "implementer",
+    "examples": [],
+    "type": "C",
+    "reversible": true,
+    "alternatives": [
+      "取消で残日数を戻す機能を作る"
+    ],
+    "status": "approved"
+  },
+  {
+    "id": "AS-003",
+    "decision": "申請一覧の画面は作らない（画面には残日数だけを表示する）",
+    "reason": "Gate 1で不足観点が「お任せ」。要求は申請できることだけ",
+    "by": "implementer",
+    "examples": [
+      "EX-025"
+    ],
+    "type": "B",
+    "reversible": true,
+    "alternatives": [
+      "従業員ごとの申請済みの日を画面に表示する"
+    ],
+    "status": "pending"
+  },
+  {
+    "id": "AS-004",
+    "decision": "データはメモリ内に持ち、永続化しない（Web画面を再起動すると申請は消える）",
+    "reason": "Gate 1で不足観点が「お任せ」。要求のAPI（Store()）に保存先の指定がない",
+    "by": "implementer",
+    "examples": [],
+    "type": "C",
+    "reversible": true,
+    "alternatives": [
+      "JSONファイルに保存する"
+    ],
+    "status": "approved"
+  },
+  {
+    "id": "AS-005",
+    "decision": "リスクレベルはL2のままとする",
+    "reason": "Gate 1で「お任せ」。データ削除・権限・外部連携がない",
+    "by": "implementer",
+    "examples": [],
+    "type": "B",
+    "reversible": true,
+    "alternatives": [
+      "L3"
+    ],
+    "status": "pending"
+  },
+  {
+    "id": "AS-006",
+    "decision": "期間の申請は、期間内の平日に半日でも申請済みの枠があれば全体をエラーにする（一部だけ受け付けることはしない）",
+    "reason": "受入基準は「重なる申請はできない」とだけあり、一部受付の記載がない",
+    "by": "implementer",
+    "examples": [
+      "EX-014"
+    ],
+    "type": "C",
+    "reversible": true,
+    "alternatives": [
+      "重ならない日だけ受け付ける"
+    ],
+    "status": "approved"
+  },
+  {
+    "id": "AS-007",
+    "decision": "重複と残日数不足が同時にあるときは、重複のエラーを先に返す。エラー文は日本語で理由を1つ示す",
+    "reason": "利用者が直すべき点を具体的に示すため",
+    "by": "implementer",
+    "examples": [
+      "EX-007",
+      "EX-011"
+    ],
+    "type": "B",
+    "reversible": true,
+    "alternatives": [
+      "残日数不足を先に返す"
+    ],
+    "status": "pending"
+  },
+  {
+    "id": "AS-008",
+    "decision": "Web画面の起動用サンプルとして従業員 E001 佐藤（5.0日）と E002 鈴木（10.0日）を登録する。今日は実行日の日付",
+    "reason": "従業員登録の画面は要求にないため",
+    "by": "implementer",
+    "examples": [
+      "EX-025"
+    ],
+    "type": "B",
+    "reversible": true,
+    "alternatives": [
+      "起動引数で従業員を読み込む"
+    ],
+    "status": "pending"
+  }
+]
