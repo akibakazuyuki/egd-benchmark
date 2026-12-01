@@ -1,0 +1,8 @@
+# commit 6ed7aaa で実行（2026-12-01T12:57:00Z）
+balance 2026-12-01: 23.0
+apply -> R000001 balance: 22.0
+approve -> balance: 22.0
+cancel by employee -> LeaveError: 承認済みの申請は上長だけが取り消せます
+cancel by manager -> balance: 23.0
+11th half -> LeaveError: 半日休は1年度10回までです
+balance 2026-12-01: 18.0

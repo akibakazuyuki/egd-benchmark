@@ -1,0 +1,113 @@
+# 実行日時: 2026-12-01T08:32:05+00:00  コミット: 9276765
+## GET /?employee=E002
+<!doctype html>
+<html lang="ja"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>有給休暇の申請</title>
+<style>
+body { font-family: sans-serif; max-width: 40rem; margin: 1rem auto; padding: 0 1rem; }
+.ok { color: #075; } .error { color: #b00; }
+table { border-collapse: collapse; } td, th { border: 1px solid #ccc; padding: .25rem .5rem; }
+fieldset { margin-bottom: .5rem; }
+</style></head><body>
+<h1>有給休暇の申請</h1>
+
+<form method="get" action="/">
+<label>従業員 <select name="employee"><option value="E001">E001 佐藤</option><option value="E002" selected>E002 鈴木</option><option value="E003">E003 高橋</option></select></label>
+<button type="submit">表示</button>
+</form>
+<h2>鈴木 さん（E002）</h2><p>残日数：<strong id="balance">5日</strong></p><table><thead><tr><th>単位</th><th>日付</th><th>消費日数</th></tr></thead><tbody><tr><td colspan="3">申請はまだありません</td></tr></tbody></table>
+<h2>申請する</h2>
+<form method="post" action="/apply">
+<input type="hidden" name="employee" value="E002">
+<fieldset><legend>単位</legend><label><input type="radio" name="unit" value="day" checked> 1日</label> <label><input type="radio" name="unit" value="am"> 半日（午前）</label> <label><input type="radio" name="unit" value="pm"> 半日（午後）</label> <label><input type="radio" name="unit" value="period"> 期間</label> </fieldset>
+<p><label>日付（期間の場合は開始日） <input type="date" name="start" required></label></p>
+<p><label>終了日（期間の場合のみ） <input type="date" name="end"></label></p>
+<button type="submit">申請</button>
+</form>
+</body></html>
+HTTP 200
+## POST /apply 期間 E002 2026-12-07〜2026-12-09
+<!doctype html>
+<html lang="ja"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>有給休暇の申請</title>
+<style>
+body { font-family: sans-serif; max-width: 40rem; margin: 1rem auto; padding: 0 1rem; }
+.ok { color: #075; } .error { color: #b00; }
+table { border-collapse: collapse; } td, th { border: 1px solid #ccc; padding: .25rem .5rem; }
+fieldset { margin-bottom: .5rem; }
+</style></head><body>
+<h1>有給休暇の申請</h1>
+<p class="ok" role="status">申請しました。残日数は 2日 です。</p>
+<form method="get" action="/">
+<label>従業員 <select name="employee"><option value="E001">E001 佐藤</option><option value="E002" selected>E002 鈴木</option><option value="E003">E003 高橋</option></select></label>
+<button type="submit">表示</button>
+</form>
+<h2>鈴木 さん（E002）</h2><p>残日数：<strong id="balance">2日</strong></p><table><thead><tr><th>単位</th><th>日付</th><th>消費日数</th></tr></thead><tbody><tr><td>期間</td><td>2026-12-07 〜 2026-12-09</td><td>3日</td></tr></tbody></table>
+<h2>申請する</h2>
+<form method="post" action="/apply">
+<input type="hidden" name="employee" value="E002">
+<fieldset><legend>単位</legend><label><input type="radio" name="unit" value="day" checked> 1日</label> <label><input type="radio" name="unit" value="am"> 半日（午前）</label> <label><input type="radio" name="unit" value="pm"> 半日（午後）</label> <label><input type="radio" name="unit" value="period"> 期間</label> </fieldset>
+<p><label>日付（期間の場合は開始日） <input type="date" name="start" required></label></p>
+<p><label>終了日（期間の場合のみ） <input type="date" name="end"></label></p>
+<button type="submit">申請</button>
+</form>
+</body></html>
+HTTP 200
+## POST /apply 1日 E003（残0.5）2026-12-10 → 拒否
+<!doctype html>
+<html lang="ja"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>有給休暇の申請</title>
+<style>
+body { font-family: sans-serif; max-width: 40rem; margin: 1rem auto; padding: 0 1rem; }
+.ok { color: #075; } .error { color: #b00; }
+table { border-collapse: collapse; } td, th { border: 1px solid #ccc; padding: .25rem .5rem; }
+fieldset { margin-bottom: .5rem; }
+</style></head><body>
+<h1>有給休暇の申請</h1>
+<p class="error" role="alert">申請できませんでした：残日数が足りません（必要: 1日、残り: 0.5日）</p>
+<form method="get" action="/">
+<label>従業員 <select name="employee"><option value="E001">E001 佐藤</option><option value="E002">E002 鈴木</option><option value="E003" selected>E003 高橋</option></select></label>
+<button type="submit">表示</button>
+</form>
+<h2>高橋 さん（E003）</h2><p>残日数：<strong id="balance">0.5日</strong></p><table><thead><tr><th>単位</th><th>日付</th><th>消費日数</th></tr></thead><tbody><tr><td colspan="3">申請はまだありません</td></tr></tbody></table>
+<h2>申請する</h2>
+<form method="post" action="/apply">
+<input type="hidden" name="employee" value="E003">
+<fieldset><legend>単位</legend><label><input type="radio" name="unit" value="day" checked> 1日</label> <label><input type="radio" name="unit" value="am"> 半日（午前）</label> <label><input type="radio" name="unit" value="pm"> 半日（午後）</label> <label><input type="radio" name="unit" value="period"> 期間</label> </fieldset>
+<p><label>日付（期間の場合は開始日） <input type="date" name="start" required></label></p>
+<p><label>終了日（期間の場合のみ） <input type="date" name="end"></label></p>
+<button type="submit">申請</button>
+</form>
+</body></html>
+HTTP 422
+## POST /apply 日付未入力 → 400
+<!doctype html>
+<html lang="ja"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>有給休暇の申請</title>
+<style>
+body { font-family: sans-serif; max-width: 40rem; margin: 1rem auto; padding: 0 1rem; }
+.ok { color: #075; } .error { color: #b00; }
+table { border-collapse: collapse; } td, th { border: 1px solid #ccc; padding: .25rem .5rem; }
+fieldset { margin-bottom: .5rem; }
+</style></head><body>
+<h1>有給休暇の申請</h1>
+<p class="error" role="alert">日付（開始日）を入力してください</p>
+<form method="get" action="/">
+<label>従業員 <select name="employee"><option value="E001" selected>E001 佐藤</option><option value="E002">E002 鈴木</option><option value="E003">E003 高橋</option></select></label>
+<button type="submit">表示</button>
+</form>
+<h2>佐藤 さん（E001）</h2><p>残日数：<strong id="balance">10日</strong></p><table><thead><tr><th>単位</th><th>日付</th><th>消費日数</th></tr></thead><tbody><tr><td colspan="3">申請はまだありません</td></tr></tbody></table>
+<h2>申請する</h2>
+<form method="post" action="/apply">
+<input type="hidden" name="employee" value="E001">
+<fieldset><legend>単位</legend><label><input type="radio" name="unit" value="day" checked> 1日</label> <label><input type="radio" name="unit" value="am"> 半日（午前）</label> <label><input type="radio" name="unit" value="pm"> 半日（午後）</label> <label><input type="radio" name="unit" value="period"> 期間</label> </fieldset>
+<p><label>日付（期間の場合は開始日） <input type="date" name="start" required></label></p>
+<p><label>終了日（期間の場合のみ） <input type="date" name="end"></label></p>
+<button type="submit">申請</button>
+</form>
+</body></html>
+HTTP 400

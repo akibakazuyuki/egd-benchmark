@@ -1,0 +1,114 @@
+{
+  "cycle": "C-001",
+  "events": [
+    {
+      "event": "cycle_started",
+      "at": "2026-12-01T12:46:14+00:00"
+    },
+    {
+      "event": "gate1_brief",
+      "at": "2026-12-01T12:47:46+00:00",
+      "chars": 2160
+    },
+    {
+      "event": "gate1_brief",
+      "at": "2026-12-01T12:47:52+00:00",
+      "chars": 2093
+    },
+    {
+      "event": "gate1_brief",
+      "at": "2026-12-01T12:47:58+00:00",
+      "chars": 2056
+    },
+    {
+      "event": "gate1_brief",
+      "at": "2026-12-01T12:48:03+00:00",
+      "chars": 2029
+    },
+    {
+      "event": "gate1_brief",
+      "at": "2026-12-01T12:48:07+00:00",
+      "chars": 2004
+    },
+    {
+      "event": "gate1_brief",
+      "at": "2026-12-01T12:48:10+00:00",
+      "chars": 2003
+    },
+    {
+      "event": "gate1_brief",
+      "at": "2026-12-01T12:48:13+00:00",
+      "chars": 1999
+    },
+    {
+      "event": "gate1_locked",
+      "at": "2026-12-01T12:51:17+00:00",
+      "version": 1
+    },
+    {
+      "event": "verified",
+      "at": "2026-12-01T12:53:50+00:00",
+      "ok": true
+    },
+    {
+      "event": "verified",
+      "at": "2026-12-01T12:54:11+00:00",
+      "ok": true
+    },
+    {
+      "event": "verified",
+      "at": "2026-12-01T12:54:33+00:00",
+      "ok": true
+    },
+    {
+      "event": "report_generated",
+      "at": "2026-12-01T12:54:33+00:00"
+    },
+    {
+      "event": "report_generated",
+      "at": "2026-12-01T12:54:39+00:00"
+    },
+    {
+      "event": "gate2_reject",
+      "at": "2026-12-01T12:55:27+00:00",
+      "decision": "reject",
+      "note": "人事：半日休の上限を1年度5回から10回に変更。仮定AS-001〜AS-008はこのままでよい。その他は承認",
+      "type": "requirement_change"
+    },
+    {
+      "event": "gate1_brief",
+      "at": "2026-12-01T12:55:33+00:00",
+      "chars": 1652
+    },
+    {
+      "event": "gate1_locked",
+      "at": "2026-12-01T12:56:25+00:00",
+      "version": 2
+    },
+    {
+      "event": "verified",
+      "at": "2026-12-01T12:57:18+00:00",
+      "ok": true
+    },
+    {
+      "event": "verified",
+      "at": "2026-12-01T12:57:34+00:00",
+      "ok": true
+    },
+    {
+      "event": "verified",
+      "at": "2026-12-01T12:57:55+00:00",
+      "ok": true
+    },
+    {
+      "event": "report_generated",
+      "at": "2026-12-01T12:57:55+00:00"
+    },
+    {
+      "event": "gate2_accept",
+      "at": "2026-12-01T12:58:24+00:00",
+      "decision": "accept",
+      "note": "人事：第2版（半日休10回）を受け入れ"
+    }
+  ]
+}
