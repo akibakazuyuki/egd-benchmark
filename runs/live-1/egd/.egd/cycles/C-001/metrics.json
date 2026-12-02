@@ -1,0 +1,70 @@
+{
+  "cycle": "C-001",
+  "events": [
+    {
+      "event": "cycle_started",
+      "at": "2026-12-01T13:26:45+00:00"
+    },
+    {
+      "event": "gate1_brief",
+      "at": "2026-12-01T13:28:17+00:00",
+      "chars": 1619
+    },
+    {
+      "event": "gate1_brief",
+      "at": "2026-12-01T13:28:34+00:00",
+      "chars": 1619
+    },
+    {
+      "event": "gate1_brief",
+      "at": "2026-12-01T13:28:48+00:00",
+      "chars": 1104
+    },
+    {
+      "event": "gate1_brief",
+      "at": "2026-12-01T13:28:53+00:00",
+      "chars": 995
+    },
+    {
+      "event": "gate1_brief",
+      "at": "2026-12-01T13:28:59+00:00",
+      "chars": 1024
+    },
+    {
+      "event": "gate1_brief",
+      "at": "2026-12-01T13:29:03+00:00",
+      "chars": 1006
+    },
+    {
+      "event": "gate1_brief",
+      "at": "2026-12-01T13:29:06+00:00",
+      "chars": 998
+    },
+    {
+      "event": "gate1_locked",
+      "at": "2026-12-01T13:44:50+00:00",
+      "version": 1
+    },
+    {
+      "event": "verified",
+      "at": "2026-12-01T13:46:56+00:00",
+      "ok": true
+    },
+    {
+      "event": "verified",
+      "at": "2026-12-01T13:47:11+00:00",
+      "ok": true
+    },
+    {
+      "event": "report_generated",
+      "at": "2026-12-01T13:47:13+00:00",
+      "chars": 727
+    },
+    {
+      "event": "gate2_accept",
+      "at": "2026-12-01T22:15:33+00:00",
+      "decision": "accept",
+      "note": "人事がGate 2で受入。仮定AS-001〜006はこのままで承認"
+    }
+  ]
+}

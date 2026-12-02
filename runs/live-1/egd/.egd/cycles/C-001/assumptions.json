@@ -1,0 +1,111 @@
+[
+  {
+    "id": "AS-001",
+    "decision": "付与分の失効日は『入社日から(6+12k+24)か月後の応当日（なければ月末）』とし、その日から使えない。2/29付与分は2年後の2/28から使えない",
+    "reason": "受入基準は『付与日から2年間（2年後の前日まで）』だが、応当日のない月の扱いが未定義。次々回の付与日と同じ日に失効させると付与と失効の境目がそろう",
+    "by": "implementer",
+    "examples": [
+      "EX-003",
+      "EX-013"
+    ],
+    "type": "C",
+    "reversible": true,
+    "alternatives": [
+      "2/29付与分は2年後の2/28まで有効（3/1失効）"
+    ],
+    "status": "approved"
+  },
+  {
+    "id": "AS-002",
+    "decision": "1日の申請を2つの付与分に0.5日ずつ分けて割り当てることを認めた（古い付与分の残りが0.5日のとき）",
+    "reason": "受入基準に記載がない。分けないと残0.5日が実質使えず失効しやすい",
+    "by": "implementer",
+    "examples": [
+      "EX-008"
+    ],
+    "type": "C",
+    "reversible": true,
+    "alternatives": [
+      "1件の申請は1つの付与分からだけ使う"
+    ],
+    "status": "approved"
+  },
+  {
+    "id": "AS-003",
+    "decision": "却下の操作は作らず、承認待ちのまま休暇日を過ぎた申請も自動では消さずに残日数から引き続ける。不要なら上長が取り消す",
+    "reason": "要求とAPIに却下・自動失効がない。勝手に消すと残日数が増えて見える",
+    "by": "implementer",
+    "examples": [
+      "EX-004",
+      "EX-011"
+    ],
+    "type": "C",
+    "reversible": true,
+    "alternatives": [
+      "休暇日を過ぎた承認待ちは自動で取消扱い",
+      "reject操作を追加"
+    ],
+    "status": "approved"
+  },
+  {
+    "id": "AS-004",
+    "decision": "承認に期限を設けない（休暇日以降でも承認できる）。approve には日付の引数がないため",
+    "reason": "受入基準に記載がない。事後承認の運用を妨げない",
+    "by": "implementer",
+    "examples": [
+      "EX-004"
+    ],
+    "type": "C",
+    "reversible": true,
+    "alternatives": [
+      "休暇日を過ぎたら承認不可（approveに日付引数が必要）"
+    ],
+    "status": "approved"
+  },
+  {
+    "id": "AS-005",
+    "decision": "何日先の休暇でも申請できる（上限なし）。将来の付与分も入社日から計算して使う",
+    "reason": "受入基準（質問4の回答A）に先の上限がない",
+    "by": "implementer",
+    "examples": [
+      "EX-012"
+    ],
+    "type": "C",
+    "reversible": true,
+    "alternatives": [
+      "1年先まで"
+    ],
+    "status": "approved"
+  },
+  {
+    "id": "AS-006",
+    "decision": "上長は承認待ちの申請も期限なく取り消せる",
+    "reason": "質問2の回答Aは『上長は休暇日以降も可』で、承認待ち・承認済みを区別していない",
+    "by": "implementer",
+    "examples": [
+      "EX-011"
+    ],
+    "type": "C",
+    "reversible": true,
+    "alternatives": [
+      "上長が取り消せるのは承認済みだけ"
+    ],
+    "status": "approved"
+  },
+  {
+    "id": "AS-007",
+    "decision": "申請IDは 'R00001' 形式の文字列。残日数は整数なら int、半端があれば float（例 9.5）で返す。状態を見る status(rid) を追加",
+    "reason": "表示形式の判断",
+    "by": "implementer",
+    "examples": [
+      "EX-004",
+      "EX-005"
+    ],
+    "type": "B",
+    "reversible": true,
+    "alternatives": [
+      "残日数を常にfloatで返す"
+    ],
+    "status": "pending"
+  }
+]
