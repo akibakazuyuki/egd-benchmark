@@ -1,0 +1,8 @@
+# 実行コミット: 7c01471
+# 実行内容: 要求文の呼び出し例を src/leave2 で実行
+balance 2026-12-01: 23
+apply -> R00001 balance: 22 pending
+approve -> approved
+cancel -> cancelled balance: 23
+当日申請 -> LeaveError: 休暇日の前日までに申請してください
+unit=hour -> LeaveError: unit は day か half です: 'hour'

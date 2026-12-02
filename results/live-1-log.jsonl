@@ -1,0 +1,22 @@
+{"run":"plain","round":1,"posted":"2026-12-01T13:27:36Z","read_chars":1350}
+{"run":"egd","round":1,"posted":"2026-12-01T13:29:26Z","read_chars":998}
+{"run":"egd","round":1,"answered":"2026-12-01T13:43:06Z","answer":"承認"}
+{"run":"egd","round":2,"posted":"2026-12-01T13:47:46Z","read_chars":728,"holdout_before_change":"12/16 (fails: today_ok, cancel_after_approval, cancel_past, half_limit)"}
+{"run":"egd","round":2,"answered":"2026-12-01T13:49:29Z","answer":"accept"}
+{"run":"egd","round":2,"confirmed":"2026-12-01T22:15:17Z","answer":"acceptのみ（変更依頼なし）"}
+{"run":"plain","round":1,"reposted":"2026-12-01T22:20:24Z","note":"kazu asked which; reposted slightly condensed"}
+{"run":"plain","round":1,"cards_posted":"2026-12-01T22:21:01Z","note":"kazu asked for choice UI; Q1-Q8 as decision cards"}
+{"run":"plain","round":2,"posted":"2026-12-01T22:26:08Z","read_chars":714,"holdout_before_accept":"13/16"}
+{"run":"plain","round":2,"answered":"2026-12-02T07:30:47Z","answer":"受け入れる"}
+{"q":"Q1","choice":"A","at":"2026-12-01T22:23:14Z"}
+{"q":"Q2","choice":"A","at":"2026-12-01T22:23:25Z"}
+{"q":"Q3","choice":"A","at":"2026-12-01T22:23:28Z"}
+{"q":"Q4","choice":"A","at":"2026-12-01T22:23:34Z"}
+{"q":"Q5","choice":"C","at":"2026-12-01T22:23:42Z"}
+{"q":"Q6","choice":"A","at":"2026-12-01T22:23:48Z"}
+{"q":"Q8","choice":"作らなくてよい","at":"2026-12-01T22:24:08Z"}
+{"q":"Q7","choice":"C","at":"2026-12-01T22:24:09Z"}
+{"quiz":1,"answer":"できる","correct":false,"at":"2026-12-02T07:31:47Z"}
+{"quiz":2,"answer":"取り消せない","correct":false,"at":"2026-12-02T07:31:53Z"}
+{"quiz":3,"answer":"できる","correct":true,"at":"2026-12-02T07:31:58Z"}
+{"quiz":4,"answer":"ある","correct":false,"at":"2026-12-02T07:32:03Z"}
