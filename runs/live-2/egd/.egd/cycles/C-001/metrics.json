@@ -1,0 +1,45 @@
+{
+  "cycle": "C-001",
+  "events": [
+    {
+      "event": "cycle_started",
+      "at": "2026-12-04T08:07:32+00:00"
+    },
+    {
+      "event": "gate1_brief",
+      "at": "2026-12-04T08:07:59+00:00",
+      "chars": 1955
+    },
+    {
+      "event": "gate1_brief",
+      "at": "2026-12-04T08:08:02+00:00",
+      "chars": 1955
+    },
+    {
+      "event": "gate1_locked",
+      "at": "2026-12-04T08:11:43+00:00",
+      "version": 1
+    },
+    {
+      "event": "verified",
+      "at": "2026-12-04T08:13:40+00:00",
+      "ok": true
+    },
+    {
+      "event": "verified",
+      "at": "2026-12-04T08:14:00+00:00",
+      "ok": true
+    },
+    {
+      "event": "report_generated",
+      "at": "2026-12-04T08:14:00+00:00",
+      "chars": 1031
+    },
+    {
+      "event": "gate2_accept",
+      "at": "2026-12-04T08:19:16+00:00",
+      "decision": "accept",
+      "note": "確認1〜5すべてはい。AS-001〜004 は推奨A（現行実装）で承認"
+    }
+  ]
+}

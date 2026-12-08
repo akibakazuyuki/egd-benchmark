@@ -1,0 +1,59 @@
+{
+  "cycle": "C-001",
+  "version": 1,
+  "locked_at": "2026-12-04T08:11:43+00:00",
+  "files": {
+    ".egd/bin/egd.py": "6b29b1a452b2b5aa52ddcab5952e0fe1bb4393b90537de4e93cc5b59f8cbd027",
+    ".egd/config.json": "e86723f1a406dca90400b1bb9de950ec0cc02b28e3e4fcb739d39613e55e0fe1",
+    ".egd/cycles/C-001/contract.yaml": "dc413e38ecf53cb80f266777f422d24fd3c7e146c3f1b22d8f9d0b3b11babf62",
+    ".egd/project.yaml": "be4bfbd58cf1d6734af1cc11da211aee4c095516238e169c9e1f763be1f64a10",
+    ".github/workflows/egd-verify.yml": "017cc39c19f93f745f58734755d20fc4fe6e22a55fbdebcd8369d03ac733e574",
+    "AGENTS.md": "b3808d1496287f349a37fc224f44ac5852187a8299843ee09e26ca438f03d9aa",
+    "tests/acceptance/C-001/test_ledger_acceptance.py": "5c865246912eed2c13c87cfdbb91866e272d889bce615daa59c67cc1be085147"
+  },
+  "examples": [
+    "EX-001",
+    "EX-002",
+    "EX-003",
+    "EX-004",
+    "EX-005",
+    "EX-006",
+    "EX-007",
+    "EX-008",
+    "EX-009",
+    "EX-010",
+    "EX-011",
+    "EX-012",
+    "EX-013",
+    "EX-014",
+    "EX-015",
+    "EX-016",
+    "EX-017"
+  ],
+  "red_check": {
+    "exit_code": 1,
+    "checked": [
+      "EX-001",
+      "EX-002",
+      "EX-003",
+      "EX-004",
+      "EX-005",
+      "EX-006",
+      "EX-007",
+      "EX-008",
+      "EX-009",
+      "EX-010",
+      "EX-011",
+      "EX-012",
+      "EX-013",
+      "EX-014",
+      "EX-015",
+      "EX-016",
+      "EX-017"
+    ],
+    "passing_before_impl": [],
+    "not_run": [],
+    "promoted_from_assumptions": []
+  },
+  "history": []
+}

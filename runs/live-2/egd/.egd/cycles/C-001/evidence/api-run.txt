@@ -1,0 +1,6 @@
+commit: d1b7c91086208a855288620b2f2bcebbc703dce4
+balance 2026-12-01: 23
+apply -> R000001 balance: 22
+approve -> balance: 22
+cancel -> balance: 23
+past date -> LeaveError cannot apply for a past date
