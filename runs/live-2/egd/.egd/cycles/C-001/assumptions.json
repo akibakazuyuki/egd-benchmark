@@ -1,0 +1,110 @@
+[
+  {
+    "id": "AS-001",
+    "decision": "承認（approve）は休暇日を過ぎても、承認待ちであれば行える",
+    "reason": "受入基準に承認の期限がなく、approve は today を受け取らないため。事後に承認が遅れても取得自体は有効にしておく",
+    "by": "implementer",
+    "examples": [
+      "EX-006"
+    ],
+    "type": "C",
+    "reversible": true,
+    "alternatives": [
+      "休暇日を過ぎた承認待ちは承認不可（approve に today を追加する必要があり公開APIが変わる）"
+    ],
+    "status": "approved"
+  },
+  {
+    "id": "AS-002",
+    "decision": "approve は誰が承認したかを確かめない（上長かどうかの権限確認をしない）",
+    "reason": "要求の呼び出し形 approve(rid) に承認者の引数がないため。権限は呼び出し側で確認する前提",
+    "by": "implementer",
+    "examples": [
+      "EX-006"
+    ],
+    "type": "C",
+    "reversible": true,
+    "alternatives": [
+      "approve に承認者IDを追加し、上長の登録・照合を行う（公開APIの変更）"
+    ],
+    "status": "approved"
+  },
+  {
+    "id": "AS-003",
+    "decision": "申請時に、どの付与から何日消化するかを確定し、取消で同じ付与に戻す（後から付け替えない）",
+    "reason": "残日数の計算を単純で説明可能にするため。古い付与から消化する回答1-Aに沿う",
+    "by": "implementer",
+    "examples": [
+      "EX-008",
+      "EX-013"
+    ],
+    "type": "C",
+    "reversible": true,
+    "alternatives": [
+      "申請・取消のたびに全申請を古い付与から割り当て直す"
+    ],
+    "status": "approved"
+  },
+  {
+    "id": "AS-004",
+    "decision": "残日数は、休暇日が照会日の前か後かに関係なく、取消されていない申請で消化した分を、その付与が有効な間ずっと引く",
+    "reason": "要求の『承認待ちの分も引いた値』を、将来の申請にも当てはめた。予約済みの日数を二重に使えないようにするため",
+    "by": "implementer",
+    "examples": [
+      "EX-004",
+      "EX-013"
+    ],
+    "type": "C",
+    "reversible": true,
+    "alternatives": [
+      "照会日より後の休暇日の申請は引かない"
+    ],
+    "status": "approved"
+  },
+  {
+    "id": "AS-005",
+    "decision": "入社前や最初の付与前の日の残日数照会はエラーにせず0を返す",
+    "reason": "照会は副作用がなく、0が自然なため",
+    "by": "implementer",
+    "examples": [
+      "EX-001"
+    ],
+    "type": "B",
+    "reversible": true,
+    "alternatives": [
+      "入社日前の照会はLeaveError"
+    ],
+    "status": "pending"
+  },
+  {
+    "id": "AS-006",
+    "decision": "残日数は整数なら int、半日を含むときは float（例 22.5）で返す。申請IDは R000001 形式の文字列",
+    "reason": "表示が自然で、数値比較はどちらでも同じため",
+    "by": "implementer",
+    "examples": [
+      "EX-005"
+    ],
+    "type": "B",
+    "reversible": true,
+    "alternatives": [
+      "常に float",
+      "Decimal"
+    ],
+    "status": "pending"
+  },
+  {
+    "id": "AS-007",
+    "decision": "日付引数に date 以外（文字列・None など）を渡したときは LeaveError にする",
+    "reason": "『できない操作は LeaveError』に合わせる",
+    "by": "implementer",
+    "examples": [
+      "EX-016"
+    ],
+    "type": "B",
+    "reversible": true,
+    "alternatives": [
+      "TypeError のまま送出"
+    ],
+    "status": "pending"
+  }
+]

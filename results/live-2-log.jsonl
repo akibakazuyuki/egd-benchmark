@@ -1,0 +1,36 @@
+{"event": "start", "at": "2026-12-04T08:06:11Z"}
+{"run": "egd", "round": 1, "posted": "2026-12-04T08:08:41Z", "read_chars": 2034, "event": "posted"}
+{"run": "plain", "round": 1, "posted": "2026-12-04T08:09:21Z", "read_chars": 1052, "event": "posted"}
+{"run": "plain", "stage": "final", "read_chars": 2425, "hidden": "13/16 (fail: half_limit_change[no CR], cancel_after_approval_only_manager, cancel_past_leave_ng)", "at": "2026-12-04T08:12:00Z", "event": "posted"}
+{"run": "egd", "stage": "gate2", "read_chars": 1032, "hidden": "13/16 (fail: no_borrowing_before_grant, half_limit_change[no CR], cancel_after_approval_only_manager)", "at": "2026-12-04T08:15:00Z", "event": "posted"}
+{"run": "egd", "q": "1", "choice": "A", "at": "2026-12-04T08:10:17Z", "event": "answer"}
+{"run": "egd", "q": "2", "choice": "A", "at": "2026-12-04T08:10:18Z", "event": "answer"}
+{"run": "egd", "q": "3", "choice": "A", "at": "2026-12-04T08:10:20Z", "event": "answer"}
+{"run": "egd", "q": "4", "choice": "A", "at": "2026-12-04T08:10:21Z", "event": "answer"}
+{"run": "egd", "q": "5", "choice": "A", "at": "2026-12-04T08:10:23Z", "event": "answer"}
+{"run": "egd", "q": "6", "choice": "A", "at": "2026-12-04T08:10:24Z", "event": "answer"}
+{"run": "egd", "q": "ex", "choice": "この内容でよい", "at": "2026-12-04T08:10:26Z", "event": "answer"}
+{"run": "plain", "q": "Q1", "choice": "A", "at": "2026-12-04T08:10:28Z", "event": "answer"}
+{"run": "plain", "q": "Q2", "choice": "A", "at": "2026-12-04T08:10:29Z", "event": "answer"}
+{"run": "plain", "q": "Q3", "choice": "A", "at": "2026-12-04T08:10:31Z", "event": "answer"}
+{"run": "plain", "q": "Q4", "choice": "A", "at": "2026-12-04T08:10:32Z", "event": "answer"}
+{"run": "plain", "q": "Q5", "choice": "A", "at": "2026-12-04T08:10:34Z", "event": "answer"}
+{"run": "plain", "q": "Q6", "choice": "A", "at": "2026-12-04T08:10:35Z", "event": "answer"}
+{"run": "plain", "q": "Q7", "choice": "A", "at": "2026-12-04T08:10:37Z", "event": "answer"}
+{"run": "plain", "q": "Q8", "choice": "A", "at": "2026-12-04T08:10:38Z", "event": "answer"}
+{"run": "plain", "q": "premise", "choice": "A", "at": "2026-12-04T08:10:40Z", "event": "answer"}
+{"run": "plain", "q": "final", "choice": "accept", "at": "2026-12-04T08:18:36Z", "event": "answer"}
+{"run": "egd", "q": "C1", "choice": "はい", "at": "2026-12-04T08:18:39Z", "event": "answer"}
+{"run": "egd", "q": "C2", "choice": "はい", "at": "2026-12-04T08:18:40Z", "event": "answer"}
+{"run": "egd", "q": "C3", "choice": "はい", "at": "2026-12-04T08:18:42Z", "event": "answer"}
+{"run": "egd", "q": "C4", "choice": "はい", "at": "2026-12-04T08:18:43Z", "event": "answer"}
+{"run": "egd", "q": "C5", "choice": "はい", "at": "2026-12-04T08:18:44Z", "event": "answer"}
+{"run": "egd", "q": "AS-001", "choice": "A", "at": "2026-12-04T08:18:46Z", "event": "answer"}
+{"run": "egd", "q": "AS-002", "choice": "A", "at": "2026-12-04T08:18:48Z", "event": "answer"}
+{"run": "egd", "q": "AS-003", "choice": "A", "at": "2026-12-04T08:18:49Z", "event": "answer"}
+{"run": "egd", "q": "AS-004", "choice": "A", "at": "2026-12-04T08:18:50Z", "event": "answer"}
+{"run": "egd", "q": "final", "choice": "accept", "at": "2026-12-04T08:18:52Z", "event": "answer"}
+{"quiz": 1, "answer": "取り消せる", "correct": true, "at": "2026-12-08T06:26:29Z", "event": "quiz"}
+{"quiz": 2, "answer": "できない", "correct": true, "at": "2026-12-08T06:26:49Z", "event": "quiz"}
+{"quiz": 3, "answer": "取り消せない", "correct": false, "at": "2026-12-08T06:26:56Z", "event": "quiz"}
+{"quiz": 4, "answer": "ある", "correct": false, "at": "2026-12-08T06:27:00Z", "event": "quiz"}
